@@ -1,8 +1,9 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   ArrowRight,
   CalendarClock,
+  Camera,
   ClipboardCheck,
   Factory,
   Gauge,
@@ -10,6 +11,7 @@ import {
   MapPin,
   MessageCircle,
   Phone,
+  Play,
   Ruler,
   Sparkles,
   Wrench,
@@ -79,9 +81,31 @@ const PILARES = [
   },
 ] as const;
 
+const CAPACIDADES_TALLER = [
+  "Torno paralelo y fresadora vertical",
+  "Soldadura TIG, MIG y oxicorte",
+  "Rectificación de motores y ejes",
+  "Control dimensional antes de entregar",
+] as const;
+
 export function PublicLandingPage() {
   const { usuario, cargando } = useStaffAuth();
   const navigate = useNavigate();
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [reducirMovimiento] = useState(
+    () =>
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
+  const [reproduciendo, setReproduciendo] = useState(false);
+  const [errorVideo, setErrorVideo] = useState(false);
+
+  const iniciarVideo = () => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    void video.play().catch(() => undefined);
+  };
 
   useEffect(() => {
     if (!cargando && usuario) {
@@ -119,6 +143,9 @@ export function PublicLandingPage() {
             <a href="#servicios" className="transition-colors hover:text-slate-900">
               Servicios
             </a>
+            <a href="#taller" className="transition-colors hover:text-slate-900">
+              Taller
+            </a>
             <a href="#empresa" className="transition-colors hover:text-slate-900">
               La empresa
             </a>
@@ -136,7 +163,7 @@ export function PublicLandingPage() {
       </header>
 
       {/* Hero */}
-      <section id="inicio" className="reveal relative overflow-hidden">
+      <section id="inicio" className="reveal relative scroll-mt-24 overflow-hidden">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_500px_at_12%_-10%,rgba(37,99,235,0.18),transparent_60%),radial-gradient(700px_420px_at_92%_8%,rgba(56,189,248,0.20),transparent_62%)]"
@@ -246,7 +273,7 @@ export function PublicLandingPage() {
       </section>
 
       {/* Servicios */}
-      <section id="servicios" className="reveal border-t border-slate-200/70 bg-white/55 py-20 lg:py-28">
+      <section id="servicios" className="reveal scroll-mt-24 border-t border-slate-200/70 bg-white/55 py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-blue-700">
@@ -283,8 +310,193 @@ export function PublicLandingPage() {
         </div>
       </section>
 
+      {/* Taller */}
+      <section
+        id="taller"
+        className="scroll-mt-24 border-t border-slate-200/70 bg-white/55 py-20 lg:py-28"
+      >
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-blue-700">
+              El taller
+            </p>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+              Máquinas reales, trabajos reales
+            </h2>
+            <p className="mt-4 text-lg leading-relaxed text-slate-600">
+              Torno, fresadora, soldadura y mecanizado en nuestro taller del Callao.
+              Cada pieza pasa por control dimensional antes de volver a planta.
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:auto-rows-[240px] lg:grid-cols-12">
+            <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:aspect-auto">
+              <img
+                src="/images/torno-paralelo.jpg"
+                alt="Torno paralelo mecanizando una pieza de acero en el taller de DYD"
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+
+            <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 lg:col-span-4 lg:aspect-auto">
+              <img
+                src="/images/fresadora-holke.jpg"
+                alt="Fresadora vertical HOLKE F-10-V en el taller de DYD"
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+
+            <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 lg:col-span-4 lg:aspect-auto">
+              <img
+                src="/images/operario-taller.jpg"
+                alt="Técnico de DYD trabajando en el banco de mecanizado"
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+
+            <figure className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 sm:aspect-[4/3] lg:col-span-4 lg:aspect-auto">
+              <img
+                src="/images/pieza-torneada.jpg"
+                alt="Pieza de gran tamaño montada en el torno para su rectificación"
+                width={720}
+                height={1280}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+
+            <figure className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 sm:aspect-[4/3] lg:col-span-4 lg:aspect-auto">
+              <img
+                src="/images/soldadora-rogue.jpg"
+                alt="Soldadora y cilindro de gas en el taller de DYD"
+                width={720}
+                height={1280}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+
+            <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 sm:col-span-2 lg:col-span-4 lg:aspect-auto">
+              <img
+                src="/images/soldadura-taller.jpg"
+                alt="Equipo de soldadura y cables en el área de soldadura del taller"
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+              />
+            </figure>
+          </div>
+
+          <div className="mt-4 grid gap-4 lg:grid-cols-12">
+            <div className="relative mx-auto w-full max-w-[300px] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-900 sm:max-w-[340px] lg:col-span-4 lg:mx-0 lg:max-w-none">
+              <video
+                ref={videoRef}
+                className="aspect-[9/16] w-full object-cover"
+                poster="/images/torno-paralelo.jpg"
+                autoPlay={!reducirMovimiento}
+                muted
+                loop
+                playsInline
+                controls
+                preload="metadata"
+                aria-label="Recorrido por el taller de DYD"
+                onPlay={() => setReproduciendo(true)}
+                onPause={() => setReproduciendo(false)}
+                onError={() => setErrorVideo(true)}
+              >
+                <source src="/videos/taller-dyd.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+
+              {!errorVideo && (
+                <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-slate-950/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+                  Video
+                </span>
+              )}
+
+              {errorVideo ? (
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-slate-950/85 p-6 text-center">
+                  <p className="max-w-xs text-sm font-semibold text-white">
+                    No se pudo cargar el video del taller.
+                  </p>
+                  <a
+                    href="/videos/taller-dyd.mp4"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-white/70"
+                  >
+                    <Play className="h-4 w-4" />
+                    Abrir video en una pestaña
+                  </a>
+                </div>
+              ) : (
+                !reproduciendo && (
+                  <button
+                    type="button"
+                    onClick={iniciarVideo}
+                    className="group absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-2.5 rounded-2xl bg-slate-950/60 px-5 py-4 text-center backdrop-blur transition hover:bg-slate-950/75 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
+                    aria-label="Reproducir video del taller"
+                  >
+                    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white text-slate-900 shadow-lg shadow-slate-950/30 transition-transform group-hover:scale-105">
+                      <Play className="ml-0.5 h-6 w-6" fill="currentColor" />
+                    </span>
+                    <span className="text-xs font-semibold text-white">
+                      Ver video del taller
+                    </span>
+                  </button>
+                )
+              )}
+            </div>
+
+            <GlassCard className="flex flex-col justify-between gap-8 p-7 lg:col-span-8 lg:p-9">
+              <div>
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600/10 text-blue-700">
+                  <Camera className="h-5 w-5" />
+                </div>
+                <h3 className="mt-5 text-2xl font-bold text-slate-900">
+                  Taller propio en el Callao
+                </h3>
+                <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-600">
+                  Torno, fresadora, soldadura y mecanizado en un mismo lugar. Así
+                  resolvemos reparaciones y fabricación de repuestos sin depender de
+                  terceros.
+                </p>
+                <ul className="mt-6 grid gap-3 text-sm text-slate-700 sm:grid-cols-2">
+                  {CAPACIDADES_TALLER.map((capacidad) => (
+                    <li key={capacidad} className="flex items-start gap-2.5">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                      <span>{capacidad}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <p className="text-xs leading-relaxed text-slate-500">
+                Equipos convencionales y CNC para reparaciones y fabricación de
+                repuestos.
+              </p>
+            </GlassCard>
+          </div>
+        </div>
+      </section>
+
       {/* La empresa */}
-      <section id="empresa" className="reveal py-20 lg:py-28">
+      <section id="empresa" className="reveal scroll-mt-24 py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
             <div>
@@ -348,7 +560,7 @@ export function PublicLandingPage() {
       {/* Contacto */}
       <section
         id="contacto"
-        className="reveal border-t border-slate-200/70 bg-white/55 py-20 lg:py-28"
+        className="reveal scroll-mt-24 border-t border-slate-200/70 bg-white/55 py-20 lg:py-28"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
@@ -450,6 +662,11 @@ export function PublicLandingPage() {
                 <li>
                   <a href="#servicios" className="transition-colors hover:text-white">
                     Servicios
+                  </a>
+                </li>
+                <li>
+                  <a href="#taller" className="transition-colors hover:text-white">
+                    Taller
                   </a>
                 </li>
                 <li>
