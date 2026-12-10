@@ -19,7 +19,7 @@ import {
   TONO_ESTADO_ORDEN,
   TONO_ESTADO_SOLICITUD,
 } from "@/lib/admin-labels";
-import { formatFecha, formatSoles } from "@/lib/format";
+import { formatFecha } from "@/lib/format";
 import { mensajeDeError } from "@/lib/http";
 import { OPCIONES_ESTADO_ORDEN } from "@/lib/portal-options";
 import type { OrdenTecnico } from "@/types/technician";
@@ -97,12 +97,6 @@ export function TechnicianOrdenesPage() {
       key: "fin",
       header: "Fin",
       cell: (orden) => formatFecha(orden.fecha_fin),
-    },
-    {
-      key: "monto",
-      header: "Monto",
-      cell: (orden) =>
-        orden.monto ? formatSoles(orden.monto) : "—",
     },
     {
       key: "acciones",

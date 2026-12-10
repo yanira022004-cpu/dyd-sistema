@@ -558,18 +558,6 @@ export function OrdenesPage() {
       ),
     },
     {
-      key: "monto",
-      header: "Monto",
-      cell: (orden) =>
-        orden.monto !== null ? (
-          <span className="font-semibold tabular-nums text-slate-900">
-            {formatSoles(orden.monto)}
-          </span>
-        ) : (
-          "—"
-        ),
-    },
-    {
       key: "fechas",
       header: "Inicio / fin",
       cell: (orden) => (
@@ -807,9 +795,6 @@ function DetalleOrden({
           <Badge variant={TONO_ESTADO_ORDEN[orden.estado]}>
             {ETIQUETA_ESTADO_ORDEN[orden.estado]}
           </Badge>
-        </DetailField>
-        <DetailField label="Monto de la orden">
-          {orden.monto !== null ? formatSoles(orden.monto) : "—"}
         </DetailField>
         <DetailField label="Técnico">
           {orden.tecnico.nombres} {orden.tecnico.apellidos}

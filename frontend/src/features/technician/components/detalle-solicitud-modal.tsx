@@ -29,7 +29,7 @@ import {
   TONO_PRIORIDAD,
   TONO_TIPO_SERVICIO,
 } from "@/lib/admin-labels";
-import { formatFechaHora, formatSoles } from "@/lib/format";
+import { formatFechaHora } from "@/lib/format";
 import { mensajeDeError } from "@/lib/http";
 import type { DiagnosticoTecnico } from "@/types/technician";
 
@@ -337,12 +337,6 @@ export function DetalleSolicitudTecnicoModal({
                         {detalle.data.orden_trabajo.trabajo_realizado}
                       </p>
                     )}
-                    <p className="text-xs text-slate-500">
-                      Monto:{" "}
-                      {detalle.data.orden_trabajo.monto
-                        ? formatSoles(detalle.data.orden_trabajo.monto)
-                        : "—"}
-                    </p>
                     <p className="text-xs text-slate-400">
                       Inicio:{" "}
                       {formatFechaHora(detalle.data.orden_trabajo.fecha_inicio)}
