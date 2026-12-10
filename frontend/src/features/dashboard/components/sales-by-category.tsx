@@ -66,8 +66,8 @@ export function SalesByCategory({
                 dataKey="categoria"
                 axisLine={false}
                 tickLine={false}
-                width={96}
-                tick={{ fill: "#64748b", fontSize: 13 }}
+                width={112}
+                tick={{ fill: "#64748b", fontSize: 14 }}
               />
               <Tooltip
                 cursor={{ fill: "rgba(37, 99, 235, 0.05)" }}

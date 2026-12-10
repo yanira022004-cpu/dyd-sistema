@@ -192,15 +192,15 @@ function ReporteIngresos({
                 dataKey="etiqueta"
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 12 }}
+                tick={{ fill: "#94a3b8", fontSize: 13 }}
                 dy={8}
               />
               <YAxis
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 12 }}
+                tick={{ fill: "#94a3b8", fontSize: 13 }}
                 tickFormatter={(valor: number) => formatCompactSoles(valor)}
-                width={56}
+                width={60}
               />
               <Tooltip cursor={{ stroke: "#bfdbfe", strokeWidth: 1 }} content={<ChartTooltip />} />
               <Area
