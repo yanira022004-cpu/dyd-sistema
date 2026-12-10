@@ -162,6 +162,26 @@ export function PublicLandingPage() {
         </div>
       </header>
 
+      {/* Portada */}
+      <figure className="portada relative h-40 overflow-hidden sm:h-52 lg:h-64">
+        <img
+          src="/images/arriba.jpeg"
+          alt="Vista panorámica del taller de DYD: laminadora de rodillos y un motor en mantenimiento"
+          width={790}
+          height={279}
+          fetchPriority="high"
+          decoding="async"
+          className="portada-mask h-full w-full object-cover object-center"
+        />
+        <figcaption className="pointer-events-none absolute inset-x-0 top-0">
+          <div className="mx-auto flex max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
+            <span className="rounded-full bg-slate-950/55 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+              Taller DYD · Callao
+            </span>
+          </div>
+        </figcaption>
+      </figure>
+
       {/* Hero */}
       <section id="inicio" className="reveal relative scroll-mt-24 overflow-hidden">
         <div
