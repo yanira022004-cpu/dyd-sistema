@@ -395,7 +395,7 @@ function CotizacionFormDialog({
             </div>
 
             {typeof errors.detalles?.message === "string" && (
-              <p className="text-[11px] font-medium text-rose-600">
+              <p className="text-2xs font-medium text-rose-600">
                 {errors.detalles.message}
               </p>
             )}
@@ -518,7 +518,7 @@ function CotizacionFormDialog({
 
                     <div className="flex items-end justify-between gap-2 sm:col-span-2">
                       <div className="min-w-0">
-                        <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+                        <p className="text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                           Subtotal
                         </p>
                         <p className="truncate text-sm font-bold text-slate-900 tabular-nums">
@@ -925,19 +925,19 @@ function CotizacionDetalleContenido({
         <table className="w-full min-w-[560px] text-left text-sm">
           <thead>
             <tr className="bg-slate-50/80">
-              <th className="px-3 py-2 text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <th className="px-3 py-2 text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Tipo
               </th>
-              <th className="px-3 py-2 text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <th className="px-3 py-2 text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Descripción
               </th>
-              <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Cant.
               </th>
-              <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Precio
               </th>
-              <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Subtotal
               </th>
             </tr>

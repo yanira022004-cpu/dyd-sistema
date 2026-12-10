@@ -82,7 +82,7 @@ export function KpiCard({
         {kpi.trend ? (
           <span
             className={cn(
-              "inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-bold",
+              "inline-flex items-center gap-1 rounded-full px-2 py-1 text-2xs font-bold",
               tendenciaPositiva
                 ? "bg-emerald-50 text-emerald-600"
                 : "bg-rose-50 text-rose-600",
@@ -96,17 +96,17 @@ export function KpiCard({
             {kpi.trend.valor}
           </span>
         ) : kpi.badge ? (
-          <span className="inline-flex items-center rounded-full bg-slate-100 px-2 py-1 text-[11px] font-bold text-slate-500">
+          <span className="inline-flex items-center rounded-full bg-slate-100 px-2 py-1 text-2xs font-bold text-slate-500">
             {kpi.badge}
           </span>
         ) : null}
       </div>
 
       <p className="mt-4 text-sm font-medium text-slate-500">{kpi.label}</p>
-      <p className="mt-1 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+      <p className="mt-1 text-3xl font-bold leading-none tracking-tight text-slate-900 tabular-nums">
         {kpi.value}
       </p>
-      <p className="mt-2.5 text-[11px] text-slate-400">{kpi.hint}</p>
+      <p className="mt-2.5 text-2xs text-slate-400">{kpi.hint}</p>
     </GlassCard>
   );
 }

@@ -96,7 +96,7 @@ export function HighlightCards({
       <GlassCard className="relative flex-1 overflow-hidden border-emerald-100/80 bg-gradient-to-br from-emerald-50/90 via-white/80 to-white/70 p-5">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <span className="inline-flex items-center rounded-full bg-emerald-100/80 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-emerald-700 ring-1 ring-emerald-200/70">
+            <span className="inline-flex items-center rounded-full bg-emerald-100/80 px-2.5 py-1 text-2xs font-bold uppercase tracking-[0.12em] text-emerald-700 ring-1 ring-emerald-200/70">
               Mejor período
             </span>
             {mejorPeriodo ? (
@@ -104,10 +104,10 @@ export function HighlightCards({
                 <p className="mt-3 text-xs font-medium text-slate-500">
                   {mejorPeriodo.periodo}
                 </p>
-                <p className="mt-1 text-[26px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+                <p className="mt-1 text-2xl font-bold leading-none tracking-tight text-slate-900 tabular-nums">
                   {mejorPeriodo.monto}
                 </p>
-                <p className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
+                <p className="mt-2 inline-flex items-center gap-1 text-2xs font-semibold text-emerald-600">
                   <ArrowUpRight className="h-3.5 w-3.5" />
                   {mejorPeriodo.delta} vs. mes anterior
                 </p>
@@ -125,7 +125,7 @@ export function HighlightCards({
       <GlassCard className="relative flex-1 overflow-hidden border-rose-100/80 bg-gradient-to-br from-rose-50/90 via-white/80 to-white/70 p-5">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-100/80 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-rose-700 ring-1 ring-rose-200/70">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-100/80 px-2.5 py-1 text-2xs font-bold uppercase tracking-[0.12em] text-rose-700 ring-1 ring-rose-200/70">
               <TriangleAlert className="h-3 w-3" />
               Requiere atención
             </span>
@@ -134,10 +134,10 @@ export function HighlightCards({
                 <p className="mt-3 text-xs font-medium text-slate-500">
                   {atencion.detalle}
                 </p>
-                <p className="mt-1 text-[26px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+                <p className="mt-1 text-2xl font-bold leading-none tracking-tight text-slate-900 tabular-nums">
                   {atencion.valor}
                 </p>
-                <p className="mt-2 text-[11px] font-medium text-rose-600">
+                <p className="mt-2 text-2xs font-medium text-rose-600">
                   Revisá el stock de materiales
                 </p>
               </>

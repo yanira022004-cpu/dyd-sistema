@@ -29,9 +29,9 @@ export function FormField({
       </Label>
       {children}
       {error ? (
-        <p className="text-[11px] font-medium text-rose-600">{error}</p>
+        <p className="text-2xs font-medium text-rose-600">{error}</p>
       ) : hint ? (
-        <p className="text-[11px] text-slate-400">{hint}</p>
+        <p className="text-2xs text-slate-400">{hint}</p>
       ) : null}
     </div>
   );

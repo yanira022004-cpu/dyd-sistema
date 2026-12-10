@@ -175,7 +175,7 @@ export function PublicLandingPage() {
         />
         <figcaption className="pointer-events-none absolute inset-x-0 top-0">
           <div className="mx-auto flex max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
-            <span className="rounded-full bg-slate-950/55 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+            <span className="rounded-full bg-slate-950/55 px-3.5 py-1.5 text-2xs font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
               Taller DYD · Callao
             </span>
           </div>
@@ -445,7 +445,7 @@ export function PublicLandingPage() {
               </video>
 
               {!errorVideo && (
-                <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-slate-950/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+                <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-slate-950/70 px-3 py-1 text-2xs font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
                   Video
                 </span>
               )}

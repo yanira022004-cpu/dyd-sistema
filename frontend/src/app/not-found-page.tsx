@@ -15,7 +15,7 @@ export function NotFoundPage() {
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600 ring-1 ring-blue-100">
           <Compass className="h-7 w-7" />
         </div>
-        <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">
+        <p className="mt-5 text-2xs font-bold uppercase tracking-[0.16em] text-slate-400">
           Error 404
         </p>
         <h1 className="mt-1.5 text-2xl font-bold tracking-tight text-slate-900">

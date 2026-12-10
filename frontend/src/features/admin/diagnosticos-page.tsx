@@ -546,7 +546,7 @@ export function DiagnosticosPage() {
 
             {detalle.data.orden_trabajo && (
               <div className="flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/70 px-4 py-3">
-                <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+                <span className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
                   Orden
                 </span>
                 <span className="text-sm font-semibold text-slate-800">
@@ -561,7 +561,7 @@ export function DiagnosticosPage() {
             )}
 
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+              <p className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
                 Adjuntos
               </p>
               {detalle.data.adjuntos.length === 0 ? (
@@ -578,7 +578,7 @@ export function DiagnosticosPage() {
                       <span className="truncate text-sm text-slate-700">
                         {adjunto.nombre_original}
                       </span>
-                      <span className="whitespace-nowrap text-[11px] text-slate-400">
+                      <span className="whitespace-nowrap text-2xs text-slate-400">
                         {formatFechaHora(adjunto.subido_en)}
                       </span>
                     </li>

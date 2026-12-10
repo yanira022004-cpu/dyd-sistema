@@ -675,7 +675,7 @@ export function MaterialesPage() {
           <div className="grid gap-6 lg:grid-cols-[1.1fr_1fr]">
             <div className="space-y-5">
               <div className="rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-blue-500">
+                <p className="text-2xs font-bold uppercase tracking-[0.1em] text-blue-500">
                   Stock actual
                 </p>
                 <p className="mt-1 text-4xl font-bold tracking-tight text-slate-900 tabular-nums">
@@ -770,14 +770,14 @@ export function MaterialesPage() {
                             {formatCantidad(movimiento.cantidad)}{" "}
                             {detalle.data.unidad}
                           </p>
-                          <p className="text-[11px] text-slate-400">
+                          <p className="text-2xs text-slate-400">
                             {movimiento.motivo ?? "Sin motivo"} ·{" "}
                             {movimiento.usuario.nombres}{" "}
                             {movimiento.usuario.apellidos}
                           </p>
                         </div>
                       </div>
-                      <span className="whitespace-nowrap text-[10px] text-slate-400">
+                      <span className="whitespace-nowrap text-2xs text-slate-400">
                         {formatFechaHora(movimiento.fecha)}
                       </span>
                     </div>

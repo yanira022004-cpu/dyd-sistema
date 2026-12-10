@@ -140,10 +140,10 @@ function ReporteKpi({
         <Icono className="h-5 w-5" />
       </div>
       <p className="mt-4 text-sm font-medium text-slate-500">{label}</p>
-      <p className="mt-1 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+      <p className="mt-1 text-3xl font-bold leading-none tracking-tight text-slate-900 tabular-nums">
         {value}
       </p>
-      <p className="mt-2.5 text-[11px] text-slate-400">{hint}</p>
+      <p className="mt-2.5 text-2xs text-slate-400">{hint}</p>
     </GlassCard>
   );
 }
@@ -192,13 +192,13 @@ function ReporteIngresos({
                 dataKey="etiqueta"
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 11 }}
+                tick={{ fill: "#94a3b8", fontSize: 12 }}
                 dy={8}
               />
               <YAxis
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 11 }}
+                tick={{ fill: "#94a3b8", fontSize: 12 }}
                 tickFormatter={(valor: number) => formatCompactSoles(valor)}
                 width={56}
               />
@@ -508,7 +508,7 @@ export function ReportesPage() {
         <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end">
             <label className="block">
-              <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <span className="mb-1 block text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Desde
               </span>
               <Input
@@ -520,7 +520,7 @@ export function ReportesPage() {
               />
             </label>
             <label className="block">
-              <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <span className="mb-1 block text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Hasta
               </span>
               <Input
@@ -565,7 +565,7 @@ export function ReportesPage() {
 
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end">
             <label className="block">
-              <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <span className="mb-1 block text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Reporte
               </span>
               <Select
@@ -584,7 +584,7 @@ export function ReportesPage() {
               </Select>
             </label>
             <label className="block sm:hidden">
-              <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <span className="mb-1 block text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Formato
               </span>
               <Select
@@ -600,7 +600,7 @@ export function ReportesPage() {
               </Select>
             </label>
             <label className="hidden sm:block">
-              <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+              <span className="mb-1 block text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                 Formato
               </span>
               <Select
@@ -711,7 +711,7 @@ export function ReportesPage() {
 
           <div className="mt-4 space-y-3">
             <div className="rounded-xl border border-blue-100 bg-blue-50/60 p-4">
-              <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.1em] text-blue-500">
+              <div className="flex items-center gap-2 text-2xs font-bold uppercase tracking-[0.1em] text-blue-500">
                 <Clock className="h-3.5 w-3.5" />
                 Diagnóstico
               </div>
@@ -725,7 +725,7 @@ export function ReportesPage() {
                       ? `${formatCantidad(tiempoDiagnostico.data.promedio_dias)} días`
                       : "—"}
                   </p>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-2xs text-slate-500">
                     {formatNumber(tiempoDiagnostico.data?.total ?? 0)} diagnósticos
                   </p>
                 </>
@@ -733,7 +733,7 @@ export function ReportesPage() {
             </div>
 
             <div className="rounded-xl border border-indigo-100 bg-indigo-50/60 p-4">
-              <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.1em] text-indigo-500">
+              <div className="flex items-center gap-2 text-2xs font-bold uppercase tracking-[0.1em] text-indigo-500">
                 <Wrench className="h-3.5 w-3.5" />
                 Orden de trabajo
               </div>
@@ -746,7 +746,7 @@ export function ReportesPage() {
                       ? `${formatCantidad(tiempoOrden.data.promedio_dias)} días`
                       : "—"}
                   </p>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-2xs text-slate-500">
                     {formatNumber(tiempoOrden.data?.total ?? 0)} órdenes
                   </p>
                 </>
@@ -754,7 +754,7 @@ export function ReportesPage() {
             </div>
 
             <div className="rounded-xl border border-slate-200/80 bg-white/70 p-4">
-              <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+              <p className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
                 Tipo de servicio
               </p>
               <div className="mt-3">
@@ -767,7 +767,7 @@ export function ReportesPage() {
             </div>
 
             <div className="rounded-xl border border-slate-200/80 bg-white/70 p-4">
-              <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+              <p className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
                 Prioridad
               </p>
               <div className="mt-3">

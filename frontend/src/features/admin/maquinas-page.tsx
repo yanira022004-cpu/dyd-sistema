@@ -624,7 +624,7 @@ export function MaquinasPage() {
 
             <div className="grid gap-3 sm:grid-cols-3">
               <div className="rounded-xl border border-blue-100 bg-blue-50/60 px-4 py-3">
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-blue-500">
+                <p className="text-2xs font-bold uppercase tracking-[0.1em] text-blue-500">
                   Solicitudes
                 </p>
                 <p className="mt-1 text-2xl font-bold text-slate-900">
@@ -632,7 +632,7 @@ export function MaquinasPage() {
                 </p>
               </div>
               <div className="rounded-xl border border-indigo-100 bg-indigo-50/60 px-4 py-3">
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-indigo-500">
+                <p className="text-2xs font-bold uppercase tracking-[0.1em] text-indigo-500">
                   Preventivos
                 </p>
                 <p className="mt-1 text-2xl font-bold text-slate-900">
@@ -640,7 +640,7 @@ export function MaquinasPage() {
                 </p>
               </div>
               <div className="rounded-xl border border-sky-100 bg-sky-50/60 px-4 py-3">
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-sky-500">
+                <p className="text-2xs font-bold uppercase tracking-[0.1em] text-sky-500">
                   Registros de uso
                 </p>
                 <p className="mt-1 text-2xl font-bold text-slate-900">

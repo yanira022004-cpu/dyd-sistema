@@ -92,14 +92,14 @@ export function PerformanceTrend({
                 dataKey="etiqueta"
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 11 }}
+                tick={{ fill: "#94a3b8", fontSize: 12 }}
                 dy={8}
               />
               <YAxis
                 yAxisId="left"
                 axisLine={false}
                 tickLine={false}
-                tick={{ fill: "#94a3b8", fontSize: 11 }}
+                tick={{ fill: "#94a3b8", fontSize: 12 }}
                 tickFormatter={(valor: number) => formatCompactSoles(valor)}
                 width={54}
               />

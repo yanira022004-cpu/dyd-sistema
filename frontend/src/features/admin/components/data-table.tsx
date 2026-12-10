@@ -56,7 +56,7 @@ export function DataTable<T>({
                 <th
                   key={columna.key}
                   className={cn(
-                    "whitespace-nowrap px-4 py-3 text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400",
+                    "whitespace-nowrap px-4 py-3 text-2xs font-bold uppercase tracking-[0.08em] text-slate-400",
                     columna.headerClassName,
                   )}
                 >

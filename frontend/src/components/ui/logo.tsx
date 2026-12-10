@@ -9,7 +9,7 @@ interface LogoProps {
 export function Logo({ compact = false, className, invertido = false }: LogoProps) {
   return (
     <div className={cn("flex items-center gap-3", className)}>
-      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-sky-400 text-[13px] font-extrabold tracking-tight text-white shadow-lg shadow-blue-600/25">
+      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-sky-400 text-xs font-extrabold tracking-tight text-white shadow-lg shadow-blue-600/25">
         DYD
       </div>
       {!compact && (
@@ -24,7 +24,7 @@ export function Logo({ compact = false, className, invertido = false }: LogoProp
           </p>
           <p
             className={cn(
-              "text-[11px]",
+              "text-2xs",
               invertido ? "text-blue-100/90" : "text-slate-500",
             )}
           >

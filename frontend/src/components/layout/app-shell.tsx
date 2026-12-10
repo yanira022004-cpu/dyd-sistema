@@ -38,7 +38,7 @@ function SidebarContent({ nav, user, onLogout, onNavigate }: SidebarContentProps
       </div>
 
       <div className="flex-1 overflow-y-auto px-3 pb-4 scrollbar-thin">
-        <p className="px-3 pb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-400">
+        <p className="px-3 pb-2 text-2xs font-bold uppercase tracking-[0.16em] text-slate-400">
           Menú
         </p>
         <nav className="space-y-1">
@@ -54,7 +54,7 @@ function SidebarContent({ nav, user, onLogout, onNavigate }: SidebarContentProps
                 >
                   <Icono className="h-[18px] w-[18px]" />
                   <span className="flex-1">{item.label}</span>
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-400">
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-2xs font-semibold text-slate-400">
                     Pronto
                   </span>
                 </div>
@@ -99,7 +99,7 @@ function SidebarContent({ nav, user, onLogout, onNavigate }: SidebarContentProps
               <p className="truncate text-xs font-bold text-slate-900">
                 {user.nombre}
               </p>
-              <p className="truncate text-[11px] text-slate-500">{user.rol}</p>
+              <p className="truncate text-2xs text-slate-500">{user.rol}</p>
             </div>
             <button
               type="button"
@@ -176,7 +176,7 @@ export function AppShell({
             </button>
 
             <div className="min-w-0">
-              <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400">
+              <p className="text-2xs font-bold uppercase tracking-[0.14em] text-slate-400">
                 {portalLabel}
               </p>
               <p className="truncate text-sm font-bold text-slate-900">
@@ -186,14 +186,14 @@ export function AppShell({
 
             <div className="ml-auto flex items-center gap-2">
               <div className="hidden items-center gap-2 rounded-full bg-white/70 py-1 pl-1 pr-3 ring-1 ring-slate-200/70 sm:flex">
-                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-[10px] font-bold text-white">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-2xs font-bold text-white">
                   {user.iniciales}
                 </div>
                 <div className="leading-tight">
                   <p className="max-w-[130px] truncate text-xs font-bold text-slate-900">
                     {user.nombre}
                   </p>
-                  <p className="text-[10px] text-slate-500">{user.rol}</p>
+                  <p className="text-2xs text-slate-500">{user.rol}</p>
                 </div>
               </div>
             </div>

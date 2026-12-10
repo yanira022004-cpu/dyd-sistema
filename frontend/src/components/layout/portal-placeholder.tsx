@@ -30,7 +30,7 @@ export function PortalPlaceholder({
           <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/10 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-sky-300/20 blur-3xl" />
 
-          <span className="relative inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-blue-50 ring-1 ring-white/25">
+          <span className="relative inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-2xs font-bold uppercase tracking-[0.14em] text-blue-50 ring-1 ring-white/25">
             <Sparkles className="h-3 w-3" />
             Fase 1
           </span>

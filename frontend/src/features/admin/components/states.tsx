@@ -99,7 +99,7 @@ export function DetailField({
 }) {
   return (
     <div>
-      <dt className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+      <dt className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
         {label}
       </dt>
       <dd className="mt-1 text-sm font-medium text-slate-800">{children}</dd>

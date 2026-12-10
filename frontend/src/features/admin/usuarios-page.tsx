@@ -306,7 +306,7 @@ function UsuarioFormDialog({
         </div>
 
         {bloquearCambiosPropios && (
-          <p className="text-[11px] text-amber-600 sm:col-span-2">
+          <p className="text-2xs text-amber-600 sm:col-span-2">
             No podés desactivar tu propia cuenta ni cambiar tu rol.
           </p>
         )}

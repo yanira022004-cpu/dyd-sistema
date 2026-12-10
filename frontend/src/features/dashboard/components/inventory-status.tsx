@@ -74,7 +74,7 @@ export function InventoryStatus({
           )}
 
           <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-            <span className="text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            <span className="text-3xl font-bold leading-none tracking-tight text-slate-900 tabular-nums">
               {porcentajeEnStock}%
             </span>
             <span className="mt-1.5 text-xs font-medium text-slate-500">
@@ -93,7 +93,7 @@ export function InventoryStatus({
               value: segmento.value,
             }))}
           />
-          <div className="mt-4 rounded-xl bg-slate-50/80 px-3 py-2 text-[11px] font-medium text-slate-500 ring-1 ring-slate-200/70">
+          <div className="mt-4 rounded-xl bg-slate-50/80 px-3 py-2 text-2xs font-medium text-slate-500 ring-1 ring-slate-200/70">
             {hayDatos
               ? `${Math.max(0, 100 - porcentajeEnStock)}% entre bajo stock y agotado`
               : "Todavía no hay materiales activos registrados"}

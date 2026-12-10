@@ -171,7 +171,7 @@ export function ReportPreviewDialog({
                 </Badge>
               </div>
               {subtitle && (
-                <p className="mt-0.5 truncate text-[11px] text-slate-500 sm:text-xs">
+                <p className="mt-0.5 truncate text-2xs text-slate-500 sm:text-xs">
                   {subtitle}
                 </p>
               )}
@@ -274,7 +274,7 @@ export function ReportPreviewDialog({
           )}
         </div>
 
-        <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-slate-200 bg-white px-3 py-2 text-[11px] text-slate-500 sm:px-5">
+        <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-slate-200 bg-white px-3 py-2 text-2xs text-slate-500 sm:px-5">
           <span className="truncate">
             Si el PDF no se muestra, usá “Abrir en pestaña”.
           </span>

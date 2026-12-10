@@ -54,7 +54,7 @@ export function AuthLayout({
         </div>
 
         <div className="relative max-w-lg">
-          <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-blue-50 ring-1 ring-white/20">
+          <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-2xs font-semibold uppercase tracking-[0.14em] text-blue-50 ring-1 ring-white/20">
             {datos.etiqueta}
           </span>
           <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight">

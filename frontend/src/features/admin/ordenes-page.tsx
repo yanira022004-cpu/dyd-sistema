@@ -811,7 +811,7 @@ function DetalleOrden({
       </dl>
 
       <div className="rounded-xl border border-slate-200/80 bg-white/70 p-4">
-        <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+        <p className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
           Solicitud
         </p>
         <div className="mt-2 flex flex-wrap items-center gap-2">
@@ -839,7 +839,7 @@ function DetalleOrden({
       {orden.diagnostico && (
         <div className="rounded-xl border border-slate-200/80 bg-white/70 p-4">
           <div className="flex flex-wrap items-center gap-2">
-            <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate-400">
+            <p className="text-2xs font-bold uppercase tracking-[0.1em] text-slate-400">
               Diagnóstico
             </p>
             <Badge variant={TONO_ESTADO_GENERAL[orden.diagnostico.estado_general]}>
@@ -874,16 +874,16 @@ function DetalleOrden({
             <table className="w-full min-w-[520px] text-left text-sm">
               <thead>
                 <tr className="bg-slate-50/80">
-                  <th className="px-3 py-2 text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+                  <th className="px-3 py-2 text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                     Material
                   </th>
-                  <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+                  <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                     Cantidad
                   </th>
-                  <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+                  <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                     Precio
                   </th>
-                  <th className="px-3 py-2 text-right text-[11px] font-bold uppercase tracking-[0.08em] text-slate-400">
+                  <th className="px-3 py-2 text-right text-2xs font-bold uppercase tracking-[0.08em] text-slate-400">
                     Subtotal
                   </th>
                 </tr>
